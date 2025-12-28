@@ -1,0 +1,24 @@
+# Folders and files created by Android Studio
+.gradle/
+build/
+certs/
+captures/
+local.properties
+.idea/
+.DS_Store
+
+# Log files
+*.log
+
+# Keystore files
+*.jks
+*.keystore
+
+# Emulator state
+.snapshot/
+*.avd/
+
+# Misc
+*.iml
+.cxx/
+*.hprof
